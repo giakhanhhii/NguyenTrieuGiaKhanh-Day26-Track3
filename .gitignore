@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite3
+
+# Test artifacts
+test_wire.py
+test_mcp.py
+out.txt
+err.txt
+
+# IDE
+.vscode/
+.idea/
